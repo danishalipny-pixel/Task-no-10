@@ -1,0 +1,248 @@
+/* Danish Rashid Portfolio - Responsive Queries */
+
+/* ==========================================
+   Desktop / Large Screens (Min 1200px)
+   ========================================== */
+@media (min-width: 1200px) {
+    .container {
+        max-width: 1140px;
+    }
+}
+
+/* ==========================================
+   Laptops & Small Desktops (Max 1199px)
+   ========================================== */
+@media (max-width: 1199.98px) {
+    .hero-name-text {
+        font-size: 4rem;
+    }
+    
+    .hero-visual-col {
+        height: 400px;
+    }
+    
+    .floating-orbit {
+        width: 260px;
+        height: 260px;
+    }
+}
+
+/* ==========================================
+   Tablets / Landscape Mobile (Max 991px)
+   ========================================== */
+@media (max-width: 991.98px) {
+    .section-title {
+        font-size: 2.3rem;
+    }
+    
+    /* Header toggle navigation adjustment */
+    .navbar-collapse {
+        background: rgba(8, 8, 16, 0.95);
+        backdrop-filter: blur(20px);
+        -webkit-backdrop-filter: blur(20px);
+        border: 1px solid rgba(139, 92, 246, 0.25);
+        border-radius: 14px;
+        padding: 20px;
+        margin-top: 15px;
+        box-shadow: 0 10px 30px rgba(139, 92, 246, 0.15);
+    }
+    
+    .nav-link {
+        padding: 10px 0 !important;
+    }
+    
+    .nav-link::after {
+        left: 0;
+    }
+    
+    .nav-link:hover::after, .nav-link.active::after {
+        width: 40px;
+    }
+    
+    .nav-btn-wrapper {
+        margin-top: 15px;
+    }
+    
+    .nav-btn-wrapper .btn {
+        width: 100%;
+        text-align: center;
+    }
+    
+    /* Hero layout stack */
+    .hero-section {
+        text-align: center;
+        padding-top: 120px !important;
+    }
+    
+    .hero-tagline-badge {
+        justify-content: center;
+        margin-left: auto !important;
+        margin-right: auto !important;
+    }
+    
+    .hero-desc-text {
+        margin-left: auto;
+        margin-right: auto;
+    }
+    
+    .hero-action-buttons {
+        justify-content: center;
+    }
+    
+    .hero-social-links {
+        justify-content: center;
+        margin-bottom: 40px;
+    }
+    
+    /* About Me Section */
+    .about-section {
+        text-align: center;
+    }
+    
+    .about-highlights-grid {
+        text-align: left;
+    }
+    
+    /* Timeline centering & stacking */
+    .timeline-line {
+        left: 30px;
+    }
+    
+    .timeline-item {
+        width: 100%;
+        padding-left: 60px;
+        padding-right: 15px;
+    }
+    
+    .timeline-item.right {
+        left: 0%;
+    }
+    
+    .timeline-dot {
+        left: 22px !important;
+        right: auto !important;
+    }
+    
+    .timeline-item.left .timeline-dot {
+        left: 22px;
+    }
+    
+    .timeline-item.right .timeline-dot {
+        left: 22px;
+    }
+    
+    /* Contact grid */
+    .contact-form-container {
+        padding: 30px !important;
+    }
+}
+
+/* ==========================================
+   Mobile Devices (Max 767px)
+   ========================================== */
+@media (max-width: 767.98px) {
+    .hero-name-text {
+        font-size: 3rem;
+    }
+    
+    .hero-title-text {
+        font-size: 1.8rem;
+    }
+    
+    .section-title {
+        font-size: 2rem;
+    }
+    
+    .about-text {
+        font-size: 1rem;
+    }
+    
+    .timeline-container {
+        padding: 0 10px;
+    }
+    
+    .timeline-line {
+        left: 20px;
+    }
+    
+    .timeline-item {
+        padding-left: 45px;
+        padding-right: 0;
+    }
+    
+    .timeline-dot {
+        left: 12px !important;
+    }
+    
+    .timeline-content-card {
+        padding: 18px;
+    }
+    
+    .skills-tabs-container {
+        gap: 6px;
+    }
+    
+    .btn-tab {
+        padding: 6px 16px;
+        font-size: 0.85rem;
+    }
+    
+    .projects-filter-bar {
+        padding: 15px !important;
+    }
+    
+    .tech-filters-wrapper {
+        justify-content: flex-start !important;
+    }
+    
+    .contact-form-container {
+        padding: 20px !important;
+    }
+    
+    .modal-content {
+        padding: 15px !important;
+    }
+}
+
+/* ==========================================
+   Small Mobile Devices (Max 480px)
+   ========================================== */
+@media (max-width: 480px) {
+    .hero-name-text {
+        font-size: 2.4rem;
+    }
+    
+    .hero-title-text {
+        font-size: 1.4rem;
+    }
+    
+    .hero-action-buttons {
+        flex-direction: column;
+        width: 100%;
+    }
+    
+    .hero-action-buttons .btn {
+        width: 100%;
+    }
+    
+    .navbar-brand {
+        font-size: 1.5rem;
+    }
+    
+    .stat-card {
+        padding: 15px !important;
+    }
+    
+    .stat-number {
+        font-size: 1.8rem;
+    }
+}
+
+/* ==========================================
+   Custom styles to deactivate pointer on mobile touch
+   ========================================== */
+@media (hover: none) {
+    .custom-cursor, .cursor-glow {
+        display: none !important;
+    }
+}

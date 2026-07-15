@@ -1,0 +1,1210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Danish Rashid | Premium 3D Animated Personal Portfolio</title>
+    <meta name="description" content="Portfolio of Danish Rashid - Full Stack Developer, AI Enthusiast, and BBIT Student. Specializing in modern web applications, AI integration, and immersive UI/UX experiences.">
+    <meta name="keywords" content="Danish Rashid, Full Stack Developer, AI Enthusiast, BBIT, Web Developer Portfolio, Three.js Portfolio, Interactive Developer Website">
+    <meta name="author" content="Danish Rashid">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- AOS Animation CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+</head>
+<body class="dark-theme">
+
+    <!-- Loading Preloader Screen -->
+    <div id="preloader">
+        <div class="loader-content">
+            <div class="loader-logo">
+                <span class="logo-text">DR</span>
+                <div class="logo-glow"></div>
+            </div>
+            <div class="loader-bar-container">
+                <div class="loader-bar"></div>
+            </div>
+            <div class="loader-percentage">0%</div>
+            <div class="loader-status">Initializing 3D Atmosphere [Arfa Project]...</div>
+        </div>
+    </div>
+
+    <!-- Custom Glowing Mouse Cursor -->
+    <div class="custom-cursor"></div>
+    <div class="cursor-glow"></div>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress-container">
+        <div class="scroll-progress-bar"></div>
+    </div>
+
+    <!-- Three.js Canvas Backdrop -->
+    <canvas id="canvas-3d"></canvas>
+
+    <!-- Header Navigation -->
+    <header class="header fixed-top">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <a class="navbar-brand" href="#hero">
+                    <span class="brand-text">DANISH</span><span class="brand-dot">.</span>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon-custom">
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                    </span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link active" href="#hero">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                    </ul>
+                    <div class="nav-btn-wrapper ms-lg-3">
+                        <a href="#contact" class="btn btn-glow">Hire Me</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content Wrapper -->
+    <main>
+        
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section d-flex align-items-center">
+            <div class="container">
+                <div class="row align-items-center min-vh-100 py-5">
+                    <div class="col-lg-7 hero-content-col" data-aos="fade-right" data-aos-duration="1200">
+                        <div class="hero-tagline-badge mb-3">
+                            <span class="badge-dot"></span>
+                            <span class="badge-text">Available for Freelance & AI Projects</span>
+                        </div>
+                        <h4 class="hero-intro-text">Hi, I'm</h4>
+                        <h1 class="hero-name-text">Danish Rashid</h1>
+                        <h2 class="hero-title-text text-gradient">
+                            <span class="typing-text"></span><span class="typed-cursor">|</span>
+                        </h2>
+                        <p class="hero-desc-text mt-3">
+                            Building Modern Web Applications, AI Solutions and Interactive User Experiences. Combining full-stack architectural precision with creative frontend designs.
+                        </p>
+                        
+                        <div class="hero-action-buttons d-flex flex-wrap gap-3 mt-4">
+                            <a href="#contact" class="btn btn-primary-neon btn-ripple">
+                                <i class="fa-solid fa-paper-plane me-2"></i>Contact Me
+                            </a>
+                            <a href="#projects" class="btn btn-outline-neon btn-ripple">
+                                <i class="fa-solid fa-code me-2"></i>View Work
+                            </a>
+                            <a href="assets/Danish_Rashid_VIP_ATS_CV.docx" class="btn btn-glass-download btn-ripple" download="Danish_Rashid_VIP_ATS_CV.docx">
+                                <i class="fa-solid fa-download me-2"></i>Download CV
+                            </a>
+                        </div>
+                        
+                        <div class="hero-social-links d-flex gap-3 mt-5">
+                            <a href="https://github.com/danishalipny-pixel" target="_blank" class="social-icon" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                            <a href="https://app.netlify.com/teams/danish-ali-pny/projects" target="_blank" class="social-icon" aria-label="Netlify"><i class="fa-solid fa-globe"></i></a>
+                            <a href="https://www.linkedin.com/in/danish-ali-pny" target="_blank" class="social-icon" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="mailto:danishalipny@gmail.com" class="social-icon" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-5 hero-visual-col d-none d-lg-block" data-aos="fade-left" data-aos-duration="1200">
+                        <div class="hero-3d-visual-container">
+                            <div class="floating-orbit"></div>
+                            <div class="floating-tech-card glass-panel" style="--card-delay: 0s; --top: 15%; --left: 10%;">
+                                <div class="card-icon neon-purple"><i class="fa-brands fa-react"></i></div>
+                                <div>
+                                    <div class="card-title">React.js</div>
+                                    <div class="card-subtitle">Frontend Library</div>
+                                </div>
+                            </div>
+                            <div class="floating-tech-card glass-panel" style="--card-delay: 2s; --top: 65%; --left: 5%;">
+                                <div class="card-icon neon-blue"><i class="fa-brands fa-python"></i></div>
+                                <div>
+                                    <div class="card-title">Python</div>
+                                    <div class="card-subtitle">AI & ML Core</div>
+                                </div>
+                            </div>
+                            <div class="floating-tech-card glass-panel" style="--card-delay: 4s; --top: 40%; --left: 60%;">
+                                <div class="card-icon neon-cyan"><i class="fa-brands fa-laravel"></i></div>
+                                <div>
+                                    <div class="card-title">Laravel</div>
+                                    <div class="card-subtitle">Backend Framework</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <a href="#about" class="scroll-down-indicator" aria-label="Scroll Down">
+                <span class="scroll-mouse">
+                    <span class="scroll-wheel"></span>
+                </span>
+                <span class="scroll-arrow"></span>
+            </a>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="about-section py-5 position-relative">
+            <div class="container py-5">
+                <div class="row align-items-center">
+                    
+                    <!-- Left: Interactive Speaking AI Avatar Card -->
+                    <div class="col-lg-5 mb-5 mb-lg-0" data-aos="fade-right" data-aos-duration="1000">
+                        <div class="avatar-speaker-card glass-panel text-center p-4">
+                            <div class="avatar-image-wrapper mx-auto mb-4">
+                                <img src="assets/images/danish_profile.jpg" alt="Danish Rashid Avatar" class="avatar-img img-fluid">
+                                <div class="avatar-ring"></div>
+                                <div class="avatar-pulse-waves">
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+                                </div>
+                            </div>
+                            
+                            <h3 class="avatar-name">Danish Rashid</h3>
+                            <p class="avatar-title text-gradient">AI Powered Digital Assistant</p>
+                            
+                            <!-- Speech Controls -->
+                            <div class="avatar-audio-controls mt-3">
+                                <button id="btn-speak-intro" class="btn btn-neon-play btn-ripple">
+                                    <span class="play-icon"><i class="fa-solid fa-play me-2"></i></span>
+                                    <span class="play-text">Hear My Intro</span>
+                                </button>
+                                <div class="speaking-wave-container mt-3 justify-content-center d-none">
+                                    <span class="wave-bar"></span>
+                                    <span class="wave-bar"></span>
+                                    <span class="wave-bar"></span>
+                                    <span class="wave-bar"></span>
+                                    <span class="wave-bar"></span>
+                                    <span class="wave-bar"></span>
+                                </div>
+                            </div>
+                            <div class="avatar-subtitles mt-3 px-3">
+                                <p id="speech-subtitles" class="text-muted small italic-text">Click play to hear me introduce myself!</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Right: Narrative Details -->
+                    <div class="col-lg-7 ps-lg-5" data-aos="fade-left" data-aos-duration="1000">
+                        <div class="section-title-wrapper mb-4">
+                            <h2 class="section-title text-gradient">About Me</h2>
+                            <div class="section-subtitle">Who is Danish Rashid?</div>
+                        </div>
+                        <p class="about-text">
+                            I am a highly passionate <strong>Full Stack Developer</strong>, an active <strong>AI Learner</strong>, and a dedicated <strong>BBIT Student</strong>. My technical journey is built on problem-solving, structural detail, and a relentless curiosity for emerging web technologies.
+                        </p>
+                        <p class="about-text">
+                            I thrive on crafting high-performance, responsive websites that feature clean code structures and user-friendly, interactive interfaces. Currently, I am merging traditional full-stack web architectures with cutting-edge Artificial Intelligence capabilities to develop smart applications.
+                        </p>
+                        
+                        <div class="about-highlights-grid d-grid gap-3 mt-4">
+                            <div class="highlight-item d-flex align-items-center gap-3 glass-panel p-3">
+                                <div class="highlight-icon purple"><i class="fa-solid fa-brain"></i></div>
+                                <div>
+                                    <h5 class="highlight-title">AI & ML Enthusiast</h5>
+                                    <p class="highlight-desc mb-0">Applying LLMs, Prompt Engineering, and Deep Learning.</p>
+                                </div>
+                            </div>
+                            <div class="highlight-item d-flex align-items-center gap-3 glass-panel p-3">
+                                <div class="highlight-icon blue"><i class="fa-solid fa-layer-group"></i></div>
+                                <div>
+                                    <h5 class="highlight-title">Laravel & Laravel APIs</h5>
+                                    <p class="highlight-desc mb-0">Building secure, high-scale database infrastructures.</p>
+                                </div>
+                            </div>
+                            <div class="highlight-item d-flex align-items-center gap-3 glass-panel p-3">
+                                <div class="highlight-icon cyan"><i class="fa-solid fa-mobile-screen-button"></i></div>
+                                <div>
+                                    <h5 class="highlight-title">Responsive Design Core</h5>
+                                    <p class="highlight-desc mb-0">Ensuring fluid layouts across all viewing form-factors.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Timeline Section -->
+        <section id="education" class="education-section py-5 position-relative">
+            <div class="container py-5">
+                <div class="section-title-wrapper text-center mb-5">
+                    <h2 class="section-title text-gradient">Education & Journey</h2>
+                    <div class="section-subtitle">Academic Timeline & Training milestones</div>
+                </div>
+                
+                <div class="timeline-container">
+                    <div class="timeline-line"></div>
+                    
+                    <!-- Timeline Item 1 -->
+                    <div class="timeline-item left" data-aos="fade-right" data-aos-duration="1000">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content-card glass-panel">
+                            <div class="timeline-date">2017 - 2019</div>
+                            <h4 class="timeline-title">Matriculation</h4>
+                            <div class="timeline-institution">Government High School</div>
+                            <p class="timeline-desc">
+                                Completed primary secondary education in science subjects, building foundational logic and analytical skills.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <!-- Timeline Item 2 -->
+                    <div class="timeline-item right" data-aos="fade-left" data-aos-duration="1000">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content-card glass-panel">
+                            <div class="timeline-date">2019 - 2021</div>
+                            <h4 class="timeline-title">ICS (Intermediate in Computer Science)</h4>
+                            <div class="timeline-institution">Punjab College Shujabad</div>
+                            <p class="timeline-desc">
+                                Studied basic computer architectures, databases, and introductory programming concepts (C++), establishing a core interest in coding.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <!-- Timeline Item 3 -->
+                    <div class="timeline-item left" data-aos="fade-right" data-aos-duration="1000">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content-card glass-panel">
+                            <div class="timeline-date">2022 - Present</div>
+                            <h4 class="timeline-title">BBIT (Bachelor of Business & Information Technology)</h4>
+                            <div class="timeline-institution">Virtual University</div>
+                            <p class="timeline-desc">
+                                Enrolled in the BBIT degree. Had to pause studies because of unexpected family issues. Currently, I am actively continuing the degree, merging technology and business intelligence.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <!-- Timeline Item 4 -->
+                    <div class="timeline-item right" data-aos="fade-left" data-aos-duration="1000">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content-card glass-panel special-neon-purple">
+                            <div class="timeline-date">August 2024 - February 2025</div>
+                            <h4 class="timeline-title">Full Stack Development Course</h4>
+                            <div class="timeline-duration">6 Months Intensive</div>
+                            <p class="timeline-desc">
+                                Dedicated hands-on developer training program covering modern web architectures and systems integration.
+                            </p>
+                            <div class="timeline-badges d-flex flex-wrap gap-2 mt-2">
+                                <span class="badge bg-purple-semi">HTML5</span>
+                                <span class="badge bg-purple-semi">CSS3</span>
+                                <span class="badge bg-purple-semi">Bootstrap</span>
+                                <span class="badge bg-purple-semi">Tailwind</span>
+                                <span class="badge bg-purple-semi">JavaScript</span>
+                                <span class="badge bg-purple-semi">React</span>
+                                <span class="badge bg-purple-semi">PHP</span>
+                                <span class="badge bg-purple-semi">Laravel</span>
+                                <span class="badge bg-purple-semi">MySQL</span>
+                                <span class="badge bg-purple-semi">Git & GitHub</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Timeline Item 5 -->
+                    <div class="timeline-item left" data-aos="fade-right" data-aos-duration="1000">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content-card glass-panel special-neon-blue">
+                            <div class="timeline-date">2025 - Present</div>
+                            <h4 class="timeline-title">Artificial Intelligence Training</h4>
+                            <div class="timeline-institution">PNY Trainings, Arfa Karim Tower Lahore</div>
+                            <div class="timeline-duration">1 Year Program (Ongoing)</div>
+                            <p class="timeline-desc">
+                                Specialized academic program focusing on machine learning engines, automation pipelines, and deep neural network deployment.
+                            </p>
+                            <div class="timeline-badges d-flex flex-wrap gap-2 mt-2">
+                                <span class="badge bg-blue-semi">Python</span>
+                                <span class="badge bg-blue-semi">Machine Learning</span>
+                                <span class="badge bg-blue-semi">Deep Learning</span>
+                                <span class="badge bg-blue-semi">Data Science</span>
+                                <span class="badge bg-blue-semi">Prompt Engineering</span>
+                                <span class="badge bg-blue-semi">LLMs</span>
+                                <span class="badge bg-blue-semi">AI Tools</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section py-5 position-relative">
+            <div class="container py-5">
+                <div class="section-title-wrapper text-center mb-5">
+                    <h2 class="section-title text-gradient">My Skill Set</h2>
+                    <div class="section-subtitle">Core technical fluencies and engineering strengths</div>
+                </div>
+                
+                <!-- Category Tabs Selector -->
+                <div class="skills-tabs-container d-flex justify-content-center flex-wrap gap-2 mb-5" data-aos="fade-up">
+                    <button class="btn btn-tab active" data-target="frontend-skills">Frontend</button>
+                    <button class="btn btn-tab" data-target="backend-skills">Backend</button>
+                    <button class="btn btn-tab" data-target="database-skills">Database</button>
+                    <button class="btn btn-tab" data-target="tools-skills">Tools</button>
+                    <button class="btn btn-tab" data-target="ai-skills">AI & ML</button>
+                </div>
+                
+                <!-- Skills Panel wrapper -->
+                <div class="skills-panels-wrapper" data-aos="fade-up" data-aos-delay="200">
+                    
+                    <!-- Frontend Panel -->
+                    <div class="skills-panel active" id="frontend-skills">
+                        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+                            <!-- Skill Card HTML5 -->
+                            <div class="col">
+                                <div class="skill-card glass-panel">
+                                    <div class="skill-info mb-3">
+                                        <div class="skill-brand"><i class="fa-brands fa-html5 text-orange"></i> HTML5</div>
+                                        <div class="skill-pct">95%</div>
+                                    </div>
+                                    <div class="skill-progress-track">
+                                        <div class="skill-progress-fill purple" style="width: 0%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Skill Card CSS3 -->
+                            <div class="col">
+                                <div class="skill-card glass-panel">
+                                    <div class="skill-info mb-3">
+                                        <div class="skill-brand"><i class="fa-brands fa-css3-alt text-blue"></i> CSS3</div>
+                                        <div class="skill-pct">90%</div>
+                                    </div>
+                                    <div class="skill-progress-track">
+                                        <div class="skill-progress-fill purple" style="width: 0%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Skill Card Bootstrap -->
+                            <div class="col">
+                                <div class="skill-card glass-panel">
+                                    <div class="skill-info mb-3">
+                                        <div class="skill-brand"><i class="fa-brands fa-bootstrap text-purple"></i> Bootstrap</div>
+                                        <div class="skill-pct">92%</div>
+                                    </div>
+                                    <div class="skill-progress-track">
+                                        <div class="skill-progress-fill purple" style="width: 0%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Skill Card Tailwind -->
+                            <div class="col">
+                                <div class="skill-card glass-panel">
+                                    <div class="skill-info mb-3">
+                                        <div class="skill-brand"><i class="fa-brands fa-css3 text-cyan"></i> Tailwind</div>
+                                        <div class="skill-pct">88%</div>
+                                    </div>
+                                    <div class="skill-progress-track">
+                                        <div class="skill-progress-fill purple" style="width: 0%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Skill Card JavaScript -->
+                            <div class="col">
+                                <div class="skill-card glass-panel">
+                                    <div class="skill-info mb-3">
+                                        <div class="skill-brand"><i class="fa-brands fa-square-js text-yellow"></i> JavaScript (ES6+)</div>
+                                        <div class="skill-pct">90%</div>
+                                    </div>
+                                    <div class="skill-progress-track">
+                                        <div class="skill-progress-fill purple" style="width: 0%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Skill Card React -->
+                            <div class="col">
+                                <div class="skill-card glass-panel">
+                                    <div class="skill-info mb-3">
+                                        <div class="skill-brand"><i class="fa-brands fa-react text-info"></i> React.js</div>
+                                        <div class="skill-pct">85%</div>
+                                    </div>
+                                    <div class="skill-progress-track">
+                                        <div class="skill-progress-fill purple" style="width: 0%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Skill Card NextJS -->
+                            <div class="col">
+                                <div class="skill-card glass-panel">
+                                    <div class="skill-info mb-3">
+                                        <div class="skill-brand"><i class="fa-solid fa-n text-white"></i> Next.js</div>
+                                        <div class="skill-pct">80%</div>
+                                    </div>
+                                    <div class="skill-progress-track">
+                                        <div class="skill-progress-fill purple" style="width: 0%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Backend Panel -->
+                    <div class="skills-panel" id="backend-skills">
+                        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+                            <!-- Skill Card PHP -->
+                            <div class="col">
+                                <div class="skill-card glass-panel">
+                                    <div class="skill-info mb-3">
+                                        <div class="skill-brand"><i class="fa-brands fa-php text-indigo"></i> PHP</div>
+                                        <div class="skill-pct">85%</div>
+                                    </div>
+                                    <div class="skill-progress-track">
+                                        <div class="skill-progress-fill blue" style="width: 0%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Skill Card Laravel -->
+                            <div class="col">
+                                <div class="skill-card glass-panel">
+                                    <div class="skill-info mb-3">
+                                        <div class="skill-brand"><i class="fa-brands fa-laravel text-red"></i> Laravel</div>
+                                        <div class="skill-pct">90%</div>
+                                    </div>
+                                    <div class="skill-progress-track">
+                                        <div class="skill-progress-fill blue" style="width: 0%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Skill Card Nodejs -->
+                            <div class="col">
+                                <div class="skill-card glass-panel">
+                                    <div class="skill-info mb-3">
+                                        <div class="skill-brand"><i class="fa-brands fa-node-js text-green"></i> Node.js</div>
+                                        <div class="skill-pct">82%</div>
+                                    </div>
+                                    <div class="skill-progress-track">
+                                        <div class="skill-progress-fill blue" style="width: 0%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Skill Card Express -->
+                            <div class="col">
+                                <div class="skill-card glass-panel">
+                                    <div class="skill-info mb-3">
+                                        <div class="skill-brand"><i class="fa-solid fa-server text-light"></i> Express.js</div>
+                                        <div class="skill-pct">80%</div>
+                                    </div>
+                                    <div class="skill-progress-track">
+                                        <div class="skill-progress-fill blue" style="width: 0%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Database Panel -->
+                    <div class="skills-panel" id="database-skills">
+                        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+                            <!-- Skill Card MySQL -->
+                            <div class="col">
+                                <div class="skill-card glass-panel">
+                                    <div class="skill-info mb-3">
+                                        <div class="skill-brand"><i class="fa-solid fa-database text-cyan"></i> MySQL</div>
+                                        <div class="skill-pct">88%</div>
+                                    </div>
+                                    <div class="skill-progress-track">
+                                        <div class="skill-progress-fill cyan" style="width: 0%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Skill Card MongoDB -->
+                            <div class="col">
+                                <div class="skill-card glass-panel">
+                                    <div class="skill-info mb-3">
+                                        <div class="skill-brand"><i class="fa-solid fa-leaf text-green"></i> MongoDB</div>
+                                        <div class="skill-pct">82%</div>
+                                    </div>
+                                    <div class="skill-progress-track">
+                                        <div class="skill-progress-fill cyan" style="width: 0%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Tools Panel -->
+                    <div class="skills-panel" id="tools-skills">
+                        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+                            <!-- Skill Card Git -->
+                            <div class="col">
+                                <div class="skill-card glass-panel">
+                                    <div class="skill-info mb-3">
+                                        <div class="skill-brand"><i class="fa-brands fa-git-alt text-orange"></i> Git</div>
+                                        <div class="skill-pct">90%</div>
+                                    </div>
+                                    <div class="skill-progress-track">
+                                        <div class="skill-progress-fill purple" style="width: 0%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Skill Card GitHub -->
+                            <div class="col">
+                                <div class="skill-card glass-panel">
+                                    <div class="skill-info mb-3">
+                                        <div class="skill-brand"><i class="fa-brands fa-github text-white"></i> GitHub</div>
+                                        <div class="skill-pct">92%</div>
+                                    </div>
+                                    <div class="skill-progress-track">
+                                        <div class="skill-progress-fill purple" style="width: 0%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Skill Card Netlify -->
+                            <div class="col">
+                                <div class="skill-card glass-panel">
+                                    <div class="skill-info mb-3">
+                                        <div class="skill-brand"><i class="fa-solid fa-globe text-cyan"></i> Netlify</div>
+                                        <div class="skill-pct">90%</div>
+                                    </div>
+                                    <div class="skill-progress-track">
+                                        <div class="skill-progress-fill purple" style="width: 0%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Skill Card Vercel -->
+                            <div class="col">
+                                <div class="skill-card glass-panel">
+                                    <div class="skill-info mb-3">
+                                        <div class="skill-brand"><i class="fa-solid fa-triangle-exclamation text-light"></i> Vercel</div>
+                                        <div class="skill-pct">88%</div>
+                                    </div>
+                                    <div class="skill-progress-track">
+                                        <div class="skill-progress-fill purple" style="width: 0%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Skill Card VS Code -->
+                            <div class="col">
+                                <div class="skill-card glass-panel">
+                                    <div class="skill-info mb-3">
+                                        <div class="skill-brand"><i class="fa-solid fa-code text-blue"></i> VS Code</div>
+                                        <div class="skill-pct">95%</div>
+                                    </div>
+                                    <div class="skill-progress-track">
+                                        <div class="skill-progress-fill purple" style="width: 0%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Skill Card Figma -->
+                            <div class="col">
+                                <div class="skill-card glass-panel">
+                                    <div class="skill-info mb-3">
+                                        <div class="skill-brand"><i class="fa-brands fa-figma text-danger"></i> Figma</div>
+                                        <div class="skill-pct">82%</div>
+                                    </div>
+                                    <div class="skill-progress-track">
+                                        <div class="skill-progress-fill purple" style="width: 0%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- AI Panel -->
+                    <div class="skills-panel" id="ai-skills">
+                        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+                            <!-- Skill Card Python -->
+                            <div class="col">
+                                <div class="skill-card glass-panel">
+                                    <div class="skill-info mb-3">
+                                        <div class="skill-brand"><i class="fa-brands fa-python text-blue"></i> Python</div>
+                                        <div class="skill-pct">88%</div>
+                                    </div>
+                                    <div class="skill-progress-track">
+                                        <div class="skill-progress-fill blue" style="width: 0%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Skill Card Machine Learning -->
+                            <div class="col">
+                                <div class="skill-card glass-panel">
+                                    <div class="skill-info mb-3">
+                                        <div class="skill-brand"><i class="fa-solid fa-gears text-purple"></i> Machine Learning</div>
+                                        <div class="skill-pct">82%</div>
+                                    </div>
+                                    <div class="skill-progress-track">
+                                        <div class="skill-progress-fill blue" style="width: 0%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Skill Card ChatGPT -->
+                            <div class="col">
+                                <div class="skill-card glass-panel">
+                                    <div class="skill-info mb-3">
+                                        <div class="skill-brand"><i class="fa-solid fa-message text-success"></i> ChatGPT / OpenAI API</div>
+                                        <div class="skill-pct">92%</div>
+                                    </div>
+                                    <div class="skill-progress-track">
+                                        <div class="skill-progress-fill blue" style="width: 0%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Skill Card Prompt Engineering -->
+                            <div class="col">
+                                <div class="skill-card glass-panel">
+                                    <div class="skill-info mb-3">
+                                        <div class="skill-brand"><i class="fa-solid fa-wand-magic-sparkles text-warning"></i> Prompt Engineering</div>
+                                        <div class="skill-pct">90%</div>
+                                    </div>
+                                    <div class="skill-progress-track">
+                                        <div class="skill-progress-fill blue" style="width: 0%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Skill Card TensorFlow -->
+                            <div class="col">
+                                <div class="skill-card glass-panel">
+                                    <div class="skill-info mb-3">
+                                        <div class="skill-brand"><i class="fa-solid fa-network-wired text-orange"></i> TensorFlow / Deep Learning</div>
+                                        <div class="skill-pct">75%</div>
+                                    </div>
+                                    <div class="skill-progress-track">
+                                        <div class="skill-progress-fill blue" style="width: 0%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section py-5 position-relative">
+            <div class="container py-5">
+                <div class="section-title-wrapper text-center mb-5">
+                    <h2 class="section-title text-gradient">My Projects</h2>
+                    <div class="section-subtitle">Explore live applications and public repositories</div>
+                </div>
+                
+                <!-- Search & Filters -->
+                <div class="projects-filter-bar glass-panel p-3 mb-5" data-aos="fade-up">
+                    <div class="row align-items-center g-3">
+                        <div class="col-md-4">
+                            <div class="search-input-wrapper position-relative">
+                                <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                                <input type="text" id="project-search" class="form-control bg-transparent-input" placeholder="Search projects...">
+                            </div>
+                        </div>
+                        <div class="col-md-8">
+                            <div class="tech-filters-wrapper d-flex flex-wrap justify-content-md-end gap-2">
+                                <button class="btn btn-filter active" data-filter="all">All Tech</button>
+                                <button class="btn btn-filter" data-filter="html-css">HTML/CSS</button>
+                                <button class="btn btn-filter" data-filter="javascript">JavaScript</button>
+                                <button class="btn btn-filter" data-filter="react">React</button>
+                                <button class="btn btn-filter" data-filter="laravel-php">Laravel/PHP</button>
+                                <button class="btn btn-filter" data-filter="ai-python">AI/Python</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Projects Grid Loader -->
+                <div id="projects-loader" class="text-center py-5 d-none">
+                    <div class="spinner-border text-primary-neon" role="status">
+                        <span class="visually-hidden">Loading Projects...</span>
+                    </div>
+                    <p class="mt-3 text-muted">Retrieving portfolios from GitHub...</p>
+                </div>
+                
+                <!-- Projects Grid Container -->
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4" id="projects-grid" data-aos="fade-up" data-aos-delay="200">
+                    <!-- Cards injected dynamically by JS -->
+                </div>
+                
+                <!-- Pagination -->
+                <div class="projects-pagination-wrapper d-flex justify-content-center align-items-center gap-3 mt-5" data-aos="fade-up">
+                    <button id="btn-prev-page" class="btn btn-nav-circle" disabled><i class="fa-solid fa-chevron-left"></i></button>
+                    <span id="project-page-indicator" class="text-muted">Page 1 of 1</span>
+                    <button id="btn-next-page" class="btn btn-nav-circle" disabled><i class="fa-solid fa-chevron-right"></i></button>
+                </div>
+                
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="experience-section py-5 position-relative">
+            <div class="container py-5">
+                <div class="section-title-wrapper text-center mb-5">
+                    <h2 class="section-title text-gradient">Professional Expertise</h2>
+                    <div class="section-subtitle">Domains of development competency</div>
+                </div>
+                
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4" data-aos="fade-up">
+                    <!-- Exp Card 1 -->
+                    <div class="col">
+                        <div class="exp-card glass-panel h-100 p-4">
+                            <div class="exp-icon purple mb-4"><i class="fa-solid fa-code"></i></div>
+                            <h4 class="exp-title">Frontend Development</h4>
+                            <p class="exp-desc text-muted mb-0">
+                                Constructing semantic DOM structures, fluid grid layouts, interactive modern frameworks (React.js), and lightweight CSS architectures.
+                            </p>
+                        </div>
+                    </div>
+                    <!-- Exp Card 2 -->
+                    <div class="col">
+                        <div class="exp-card glass-panel h-100 p-4">
+                            <div class="exp-icon blue mb-4"><i class="fa-solid fa-layer-group"></i></div>
+                            <h4 class="exp-title">Full Stack Development</h4>
+                            <p class="exp-desc text-muted mb-0">
+                                Integrating robust PHP/Laravel server infrastructures, database integrations (MySQL, MongoDB), and secure system interfaces.
+                            </p>
+                        </div>
+                    </div>
+                    <!-- Exp Card 3 -->
+                    <div class="col">
+                        <div class="exp-card glass-panel h-100 p-4">
+                            <div class="exp-icon cyan mb-4"><i class="fa-solid fa-mobile-screen"></i></div>
+                            <h4 class="exp-title">Responsive Design</h4>
+                            <p class="exp-desc text-muted mb-0">
+                                Perfecting web scaling variables with CSS media queries and flexboxes to display assets beautifully on smartphones, tablets, and desktop resolutions.
+                            </p>
+                        </div>
+                    </div>
+                    <!-- Exp Card 4 -->
+                    <div class="col">
+                        <div class="exp-card glass-panel h-100 p-4">
+                            <div class="exp-icon purple mb-4"><i class="fa-solid fa-brain"></i></div>
+                            <h4 class="exp-title">AI Learning</h4>
+                            <p class="exp-desc text-muted mb-0">
+                                Exploring deep learning mechanics, prompt design constructs, structured fine-tuning pipelines, and data-analysis workflows via Python.
+                            </p>
+                        </div>
+                    </div>
+                    <!-- Exp Card 5 -->
+                    <div class="col">
+                        <div class="exp-card glass-panel h-100 p-4">
+                            <div class="exp-icon blue mb-4"><i class="fa-solid fa-laptop-code"></i></div>
+                            <h4 class="exp-title">Freelance Projects</h4>
+                            <p class="exp-desc text-muted mb-0">
+                                Delivering custom business platforms and digital showcases on-time, adapting features directly to specific target niches.
+                            </p>
+                        </div>
+                    </div>
+                    <!-- Exp Card 6 -->
+                    <div class="col">
+                        <div class="exp-card glass-panel h-100 p-4">
+                            <div class="exp-icon cyan mb-4"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+                            <h4 class="exp-title">Problem Solving</h4>
+                            <p class="exp-desc text-muted mb-0">
+                                Troubleshooting algorithmic bottlenecks, optimization hurdles, database normalizations, and third-party API configurations.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services-section py-5 position-relative">
+            <div class="container py-5">
+                <div class="section-title-wrapper text-center mb-5">
+                    <h2 class="section-title text-gradient">Services Rendered</h2>
+                    <div class="section-subtitle">Interactive capabilities I offer for client projects</div>
+                </div>
+                
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4" data-aos="fade-up" data-aos-delay="200">
+                    <!-- Service 1 -->
+                    <div class="col">
+                        <div class="service-card glass-panel h-100 p-4">
+                            <div class="service-icon"><i class="fa-solid fa-globe"></i></div>
+                            <h4 class="service-title mt-3">Web Development</h4>
+                            <p class="service-desc text-muted">End-to-end site development using clean modern code bases and scalable system designs.</p>
+                        </div>
+                    </div>
+                    <!-- Service 2 -->
+                    <div class="col">
+                        <div class="service-card glass-panel h-100 p-4">
+                            <div class="service-icon"><i class="fa-solid fa-code"></i></div>
+                            <h4 class="service-title mt-3">Frontend Development</h4>
+                            <p class="service-desc text-muted">Interactive web interface building with state-of-the-art styling frameworks (Tailwind, Bootstrap, React).</p>
+                        </div>
+                    </div>
+                    <!-- Service 3 -->
+                    <div class="col">
+                        <div class="service-card glass-panel h-100 p-4">
+                            <div class="service-icon"><i class="fa-solid fa-server"></i></div>
+                            <h4 class="service-title mt-3">Backend Development</h4>
+                            <p class="service-desc text-muted">Building secure APIs, routing controllers, middleware configurations, and relational database systems.</p>
+                        </div>
+                    </div>
+                    <!-- Service 4 -->
+                    <div class="col">
+                        <div class="service-card glass-panel h-100 p-4">
+                            <div class="service-icon"><i class="fa-solid fa-mobile-button"></i></div>
+                            <h4 class="service-title mt-3">Responsive Website Design</h4>
+                            <p class="service-desc text-muted">Formatting structures for multi-device displays to optimize page load formatting rules dynamically.</p>
+                        </div>
+                    </div>
+                    <!-- Service 5 -->
+                    <div class="col">
+                        <div class="service-card glass-panel h-100 p-4">
+                            <div class="service-icon"><i class="fa-solid fa-rocket"></i></div>
+                            <h4 class="service-title mt-3">Landing Pages</h4>
+                            <p class="service-desc text-muted">High-converting marketing portals featuring interactive animations and concise call-to-action systems.</p>
+                        </div>
+                    </div>
+                    <!-- Service 6 -->
+                    <div class="col">
+                        <div class="service-card glass-panel h-100 p-4">
+                            <div class="service-icon"><i class="fa-solid fa-user-tie"></i></div>
+                            <h4 class="service-title mt-3">Portfolio Websites</h4>
+                            <p class="service-desc text-muted">Custom premium interactive resume systems to illustrate developer talent dynamically.</p>
+                        </div>
+                    </div>
+                    <!-- Service 7 -->
+                    <div class="col">
+                        <div class="service-card glass-panel h-100 p-4">
+                            <div class="service-icon"><i class="fa-solid fa-microchip"></i></div>
+                            <h4 class="service-title mt-3">AI Integration</h4>
+                            <p class="service-desc text-muted">Injecting Large Language Models, prompt templates, and machine learning functionalities into standard applications.</p>
+                        </div>
+                    </div>
+                    <!-- Service 8 -->
+                    <div class="col">
+                        <div class="service-card glass-panel h-100 p-4">
+                            <div class="service-icon"><i class="fa-solid fa-link"></i></div>
+                            <h4 class="service-title mt-3">API Integration</h4>
+                            <p class="service-desc text-muted">Linking secure payment portals, analytical frameworks, maps, and social integrations to backend systems.</p>
+                        </div>
+                    </div>
+                    <!-- Service 9 -->
+                    <div class="col">
+                        <div class="service-card glass-panel h-100 p-4">
+                            <div class="service-icon"><i class="fa-solid fa-bug-slash"></i></div>
+                            <h4 class="service-title mt-3">Bug Fixing</h4>
+                            <p class="service-desc text-muted">Auditing faulty scripts, broken database loops, responsive alignment issues, and security vulnerabilities.</p>
+                        </div>
+                    </div>
+                    <!-- Service 10 -->
+                    <div class="col">
+                        <div class="service-card glass-panel h-100 p-4">
+                            <div class="service-icon"><i class="fa-solid fa-gauge-high"></i></div>
+                            <h4 class="service-title mt-3">Website Optimization</h4>
+                            <p class="service-desc text-muted">Compressing asset footprints, tuning DOM loading parameters, and boosting Lighthouse speed indexes.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Statistics Counter Section -->
+        <section id="statistics" class="stats-section py-5 position-relative">
+            <div class="container py-5">
+                <div class="row row-cols-2 row-cols-lg-5 g-4 text-center" data-aos="fade-up">
+                    <!-- Stat 1 -->
+                    <div class="col">
+                        <div class="stat-card glass-panel p-4">
+                            <div class="stat-icon mb-3 purple"><i class="fa-solid fa-check-double"></i></div>
+                            <h3 class="stat-number text-gradient" data-target="25">0</h3>
+                            <p class="stat-label mb-0">Projects Completed</p>
+                        </div>
+                    </div>
+                    <!-- Stat 2 -->
+                    <div class="col">
+                        <div class="stat-card glass-panel p-4">
+                            <div class="stat-icon mb-3 blue"><i class="fa-solid fa-cubes"></i></div>
+                            <h3 class="stat-number text-gradient" data-target="15">0</h3>
+                            <p class="stat-label mb-0">Technologies Learned</p>
+                        </div>
+                    </div>
+                    <!-- Stat 3 -->
+                    <div class="col">
+                        <div class="stat-card glass-panel p-4">
+                            <div class="stat-icon mb-3 cyan"><i class="fa-solid fa-award"></i></div>
+                            <h3 class="stat-number text-gradient" data-target="5">0</h3>
+                            <p class="stat-label mb-0">Certificates Earned</p>
+                        </div>
+                    </div>
+                    <!-- Stat 4 -->
+                    <div class="col">
+                        <div class="stat-card glass-panel p-4">
+                            <div class="stat-icon mb-3 purple"><i class="fa-brands fa-git-alt"></i></div>
+                            <h3 class="stat-number text-gradient" data-target="45">0</h3>
+                            <p class="stat-label mb-0">GitHub Repositories</p>
+                        </div>
+                    </div>
+                    <!-- Stat 5 -->
+                    <div class="col">
+                        <div class="stat-card glass-panel p-4">
+                            <div class="stat-icon mb-3 blue"><i class="fa-regular fa-clock"></i></div>
+                            <h3 class="stat-number text-gradient" data-target="1200">0</h3>
+                            <p class="stat-label mb-0">Learning Hours</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certificates Section -->
+        <section id="certificates" class="certificates-section py-5 position-relative">
+            <div class="container py-5">
+                <div class="section-title-wrapper text-center mb-5">
+                    <h2 class="section-title text-gradient">Certifications</h2>
+                    <div class="section-subtitle">Official training completions & credentials</div>
+                </div>
+                
+                <div class="row row-cols-1 row-cols-md-3 row-cols-lg-3 g-4 certificates-row" data-aos="fade-up">
+                    <!-- Cert 1 -->
+                    <div class="col">
+                        <div class="cert-card glass-panel h-100 p-3">
+                            <div class="cert-img-wrapper mb-3">
+                                <img src="assets/images/cert_fullstack.jpg" alt="Full Stack Certificate" class="img-fluid rounded">
+                                <div class="cert-overlay">
+                                    <a href="assets/images/cert_fullstack.jpg" target="_blank" class="btn btn-sm btn-light-neon"><i class="fa-solid fa-expand"></i> View Large</a>
+                                </div>
+                            </div>
+                            <h4 class="cert-title mt-2">Full Stack Development Certificate</h4>
+                            <p class="cert-desc text-muted mb-0 small">
+                                6-month intensive training program focusing on responsive interfaces, databases, APIs, and systems deployment. Completed February 2025.
+                            </p>
+                        </div>
+                    </div>
+                    <!-- Cert 2 -->
+                    <div class="col">
+                        <div class="cert-card glass-panel h-100 p-3">
+                            <div class="cert-img-wrapper mb-3">
+                                <img src="assets/images/cert_ai.jpg" alt="Artificial Intelligence Certificate" class="img-fluid rounded">
+                                <div class="cert-overlay">
+                                    <a href="assets/images/cert_ai.jpg" target="_blank" class="btn btn-sm btn-light-neon"><i class="fa-solid fa-expand"></i> View Large</a>
+                                </div>
+                            </div>
+                            <h4 class="cert-title mt-2">Artificial Intelligence Certificate</h4>
+                            <p class="cert-desc text-muted mb-0 small">
+                                1-year training track highlighting Python data pipelines, automated models, prompt optimization systems, and deep learning architectures. Ongoing.
+                            </p>
+                        </div>
+                    </div>
+                    <!-- Cert 3 -->
+                    <div class="col">
+                        <div class="cert-card glass-panel h-100 p-3">
+                            <div class="cert-img-wrapper mb-3">
+                                <img src="assets/images/cer-bbit.png" alt="Future Certifications" class="img-fluid rounded">
+                                <div class="cert-overlay">
+                                    <a href="assets/images/cer-bbit.png" target="_blank" class="btn btn-sm btn-light-neon"><i class="fa-solid fa-expand"></i> View Large</a>
+                                </div>
+                            </div>
+                            <h4 class="cert-title mt-2">Future Certifications</h4>
+                            <p class="cert-desc text-muted mb-0 small">
+                                Actively planning cloud architecture developer training, custom LLM fine-tuning structures, and advanced framework security audits.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section py-5 position-relative">
+            <div class="container py-5">
+                <div class="section-title-wrapper text-center mb-5">
+                    <h2 class="section-title text-gradient">Get In Touch</h2>
+                    <div class="section-subtitle">Let's discuss development workflows or business ideas</div>
+                </div>
+                
+                <div class="row g-5">
+                    <!-- Contact info + Map -->
+                    <div class="col-lg-5" data-aos="fade-right" data-aos-duration="1000">
+                        <div class="contact-info-wrapper d-flex flex-column gap-4 mb-4">
+                            <!-- Card Phone -->
+                            <div class="info-item-card glass-panel d-flex gap-3 p-3">
+                                <div class="info-icon purple"><i class="fa-solid fa-phone"></i></div>
+                                <div>
+                                    <div class="info-label text-muted small">Phone</div>
+                                    <a href="tel:+923102419596" class="info-link">0310 2419596</a>
+                                </div>
+                            </div>
+                            <!-- Card Email -->
+                            <div class="info-item-card glass-panel d-flex gap-3 p-3">
+                                <div class="info-icon blue"><i class="fa-solid fa-envelope"></i></div>
+                                <div>
+                                    <div class="info-label text-muted small">Email</div>
+                                    <a href="mailto:danish.ali.pny@gmail.com" class="info-link">danish.ali.pny@gmail.com</a>
+                                </div>
+                            </div>
+                            <!-- Card Location -->
+                            <div class="info-item-card glass-panel d-flex gap-3 p-3">
+                                <div class="info-icon cyan"><i class="fa-solid fa-location-dot"></i></div>
+                                <div>
+                                    <div class="info-label text-muted small">Location</div>
+                                    <div class="info-value">Lahore, Punjab, Pakistan</div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Map Wrapper -->
+                        <div class="map-embed-container glass-panel p-2 d-flex align-items-center justify-content-center" style="height: 250px;">
+                            <div class="text-center text-muted">
+                                <i class="fa-solid fa-location-dot fa-2x mb-2"></i>
+                                <p class="mb-0">Location: Lahore, Barkat Ali Road, Johar Town</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Contact Form -->
+                    <div class="col-lg-7" data-aos="fade-left" data-aos-duration="1000">
+                        <div class="contact-form-container glass-panel p-5">
+                            <h3 class="mb-4">Send a Message</h3>
+                            
+                            <form id="contact-form" novalidate>
+                                <div class="row g-4">
+                                    <!-- Field Name -->
+                                    <div class="col-md-6">
+                                        <div class="form-group position-relative">
+                                            <input type="text" id="form-name" class="form-control bg-transparent-input" placeholder="Your Name" required>
+                                            <span class="focus-border"></span>
+                                        </div>
+                                    </div>
+                                    <!-- Field Email -->
+                                    <div class="col-md-6">
+                                        <div class="form-group position-relative">
+                                            <input type="email" id="form-email" class="form-control bg-transparent-input" placeholder="Your Email Address" required>
+                                            <span class="focus-border"></span>
+                                        </div>
+                                    </div>
+                                    <!-- Field Subject -->
+                                    <div class="col-12">
+                                        <div class="form-group position-relative">
+                                            <input type="text" id="form-subject" class="form-control bg-transparent-input" placeholder="Subject Topic" required>
+                                            <span class="focus-border"></span>
+                                        </div>
+                                    </div>
+                                    <!-- Field Message -->
+                                    <div class="col-12">
+                                        <div class="form-group position-relative mb-4">
+                                            <textarea id="form-message" class="form-control bg-transparent-input" rows="5" placeholder="Detailed Message Requirements..." required></textarea>
+                                            <span class="focus-border"></span>
+                                        </div>
+                                    </div>
+                                    
+                                    <!-- Feedback Alert -->
+                                    <div class="col-12 d-none">
+                                        <div id="form-alert" class="alert p-3"></div>
+                                    </div>
+                                    
+                                    <!-- Submit Button -->
+                                    <div class="col-12">
+                                        <button type="submit" class="btn btn-primary-neon btn-ripple w-100 py-3">
+                                            <i class="fa-solid fa-paper-plane me-2"></i>Dispatch Message
+                                        </button>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer py-5 mt-5">
+        <div class="container">
+            <div class="row g-4 justify-content-between align-items-center">
+                <div class="col-md-4 text-center text-md-start">
+                    <a class="navbar-brand" href="#hero">
+                        <span class="brand-text">DANISH</span><span class="brand-dot">.</span>
+                    </a>
+                    <p class="text-muted small mt-2">
+                        Premium Developer Showcase Hub & AI Integration Portal (Arfa AI).
+                    </p>
+                </div>
+                
+                <div class="col-md-4 text-center">
+                    <div class="footer-links-group d-flex justify-content-center gap-3">
+                        <a href="#hero" class="footer-link">Home</a>
+                        <a href="#about" class="footer-link">About</a>
+                        <a href="#projects" class="footer-link">Projects</a>
+                        <a href="#contact" class="footer-link">Contact</a>
+                    </div>
+                    <p class="text-muted small mt-3 mb-0">
+                        &copy; 2026 Danish Rashid. All rights reserved.
+                    </p>
+                </div>
+                
+                <div class="col-md-4 text-center text-md-end">
+                    <div class="footer-socials d-flex justify-content-center justify-content-md-end gap-3 mb-3">
+                        <a href="https://github.com/danishalipny-pixel" target="_blank" class="footer-social-icon"><i class="fa-brands fa-github"></i></a>
+                        <a href="https://www.linkedin.com" target="_blank" class="footer-social-icon"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="mailto:danishalipny@gmail.com" class="footer-social-icon"><i class="fa-solid fa-envelope"></i></a>
+                    </div>
+                    <a href="#hero" class="back-to-top-btn" aria-label="Scroll to top"><i class="fa-solid fa-arrow-up-long"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Project Preview Detail Modal -->
+    <div class="modal fade" id="project-detail-modal" tabindex="-1" aria-labelledby="projectModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content glass-panel modal-neon-border">
+                <div class="modal-header border-0">
+                    <h5 class="modal-title text-gradient" id="projectModalLabel">Project Details</h5>
+                    <button type="button" class="btn-close-custom" data-bs-dismiss="modal" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row">
+                        <div class="col-md-6 mb-4 mb-md-0">
+                            <div class="modal-project-img-container">
+                                <img src="" alt="" id="modal-project-img" class="img-fluid rounded">
+                            </div>
+                        </div>
+                        <div class="col-md-6 d-flex flex-column justify-content-between">
+                            <div>
+                                <h4 id="modal-project-name" class="mb-2"></h4>
+                                <div class="modal-project-tags mb-3 d-flex flex-wrap gap-2"></div>
+                                <p id="modal-project-desc" class="text-muted"></p>
+                            </div>
+                            <div class="modal-project-actions d-flex gap-3 mt-4">
+                                <a href="" target="_blank" id="modal-btn-github" class="btn btn-outline-neon w-50"><i class="fa-brands fa-github me-2"></i>Source Code</a>
+                                <a href="" target="_blank" id="modal-btn-demo" class="btn btn-primary-neon w-50"><i class="fa-solid fa-arrow-up-right-from-square me-2"></i>Live Demo</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- GSAP (GreenSock Animation Platform) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    
+    <!-- AOS Animation Library -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <!-- Three.js (3D Graphics) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    
+    <!-- Bootstrap 5 Bundle with Popper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
